@@ -1,7 +1,7 @@
 var config = {
     // style: 'mapbox://styles/mapbox/streets-v12',
     // leave commented to use Mapbox Standard Style
-    accessToken: 'YOUR_MAPBOX_ACCESS_TOKEN',
+    accessToken: 'pk.eyJ1IjoianVhbmVzLXllZyIsImEiOiJjbHJocDBxd3MwMW9pMmpxcWc3aGlicmF5In0.TGFhvsDjCd8ZtwaihH1WfQ',
     showMarkers: true,
     markerColor: '#3FB1CE',
     //projection: 'equirectangular',
@@ -13,28 +13,53 @@ var config = {
     },
     insetPosition: 'bottom-right',
     theme: 'dark',
-    use3dTerrain: false, //set true for enabling 3D maps.
+    use3dTerrain: true, //set true for enabling 3D maps.
     auto: false,
-    title: 'Your Title Goes Here',
-    subtitle: 'The Storytelling Template helps you create an awesome animated map story with ease.',
-    byline: 'By a I.M. Amapper',
-    footer: 'Source: source citations, etc. <br> Created using <a href="https://github.com/mapbox/storytelling" target="_blank">Mapbox Storytelling</a> template.',
+    title: 'Signal Optimization Analysis for Jasper Avenue Intersections (109 St to 111 St) ',
+    subtitle: 'CIV E 614 - Traffic Operation and Control - Final Project Presentation',
+    byline: 'Presented by Shambel Esheti, Jiehao Bi, & Juan Esteban Lamilla Cuellar',
+    footer: 'Presented by Shambel Esheti, Jiehao Bi, & Juan Esteban Lamilla Cuellar for CIVE614 at the University of Alberta. <br>Data source: OpenStreetMap, Mapbox, City of Edmonton.',
     chapters: [
         {
             id: 'slug-style-id',
             alignment: 'left',
             hidden: false,
-            title: 'San Francisco',
-            image: './assets/san-fran.jpeg',
-            description: 'The first chapter contains a title, image, and camera view for San Francisco, California. Update the chapter data to make it your own.',
+            title: 'Jasper Avenue, Edmonton, AB',
+            image: './assets/jasper_ave.jpg',
+            description: `
+                Jasper Avenue - Edmontons "Main Street" - is a major arterial road that runs through the heart of Edmonton, Alberta, Canada. Serving as a vital transportation corridor for commuters, residents, and businesses in the area.
+                <br><br>
+                <table style="width:100%; border-collapse: collapse; font-size: 0.9em;">
+                    <thead>
+                        <tr style="border-bottom: 1px solid #ccc;">
+                            <th style="text-align: left; padding: 5px;">Metric</th>
+                            <th style="text-align: right; padding: 5px;">Value</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding: 5px;">Traffic Volume</td>
+                            <td style="text-align: right; padding: 5px;">18,000 to 27,000 vehicles per day</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 5px;">Lanes</td>
+                            <td style="text-align: right; padding: 5px;">7</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 5px;">Speed Limit</td>
+                            <td style="text-align: right; padding: 5px;">40 km/h</td>
+                        </tr>
+                    </tbody>
+                </table>
+            `,            
             location: {
-                center: [-122.418398, 37.759483],
-                zoom: 8.5,
-                pitch: 60,
+                center: [-113.50907, 53.53982],
+                zoom: 10.63,
+                pitch: 38.42,
                 bearing: 0
             },
             mapAnimation: 'flyTo',
-            rotateAnimation: false,
+            rotateAnimation: true,
             callback: '',
             onChapterEnter: [
                 // {
@@ -54,14 +79,51 @@ var config = {
             id: 'second-identifier',
             alignment: 'right',
             hidden: false,
-            title: 'Washington, D.C.',
-            image: './assets/washington-dc.jpg',
-            description: 'The second chapter flies to Washington, D.C., updates the camera pitch, and slowly rotates. <br>  <br> Washington, D.C., the capital of the United States, is a vibrant city known for its iconic landmarks, including the White House, the U.S. Capitol, and the Washington Monument. It serves as the political heart of the nation and a center for history, culture, and international diplomacy.',
+            title: '111 St NW Intersection',
+            image: './assets/111st.JPG',
+            description: `
+            <table style="width:100%; border-collapse: collapse; font-size: 0.9em;">
+                <thead>
+                    <tr style="border-bottom: 1px solid #ccc;">
+                        <th style="text-align: left; padding: 5px;">Approach</th>
+                        <th style="text-align: right; padding: 5px;">Right</th>
+                        <th style="text-align: right; padding: 5px;">Through</th>
+                        <th style="text-align: right; padding: 5px;">Left</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 5px;">North</td>
+                        <td style="text-align: right; padding: 5px;">129</td>
+                        <td style="text-align: right; padding: 5px;">106</td>
+                        <td style="text-align: right; padding: 5px;">21</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">South</td>
+                        <td style="text-align: right; padding: 5px;">0</td>
+                        <td style="text-align: right; padding: 5px;">0</td>
+                        <td style="text-align: right; padding: 5px;">0</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">East</td>
+                        <td style="text-align: right; padding: 5px;">129</td>
+                        <td style="text-align: right; padding: 5px;">633</td>
+                        <td style="text-align: right; padding: 5px;">77</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">West</td>
+                        <td style="text-align: right; padding: 5px;">16</td>
+                        <td style="text-align: right; padding: 5px;">496</td>
+                        <td style="text-align: right; padding: 5px;">23</td>
+                    </tr>
+                </tbody>
+            </table>
+            `,
             location: {
-                center: [-77.020636, 38.886900],
-                zoom: 8.5,
-                pitch: 60,
-                bearing: -43.2,
+                center: [-113.51216, 53.54094],
+                zoom: 18.23,
+                pitch: 30,
+                bearing: 90.40,
                 // flyTo additional controls-
                 // These options control the flight curve, making it move
                 // slowly and zoom out almost completely before starting
@@ -79,36 +141,214 @@ var config = {
             id: 'third-identifier',
             alignment: 'left',
             hidden: false,
-            title: 'Geneva',
-            image: './assets/geneva.jpg',
-            description: 'Geneva, Switzerland, is a picturesque city nestled along the shores of Lake Geneva, surrounded by the Alps and Jura mountains. Known as a global hub for diplomacy and finance, it is home to numerous international organizations, including the United Nations and the Red Cross.',
+            title: '110 St NW Intersection',
+            image: './assets/110st.JPG',
+            description: `
+            <b>Peak Hour Factor (PHF): 0.956</b>
+            <table style="width:100%; border-collapse: collapse; font-size: 0.9em;">
+                <thead>
+                    <tr style="border-bottom: 1px solid #ccc;">
+                        <th style="text-align: left; padding: 5px;">TIME</th>
+                        <th style="text-align: right; padding: 5px;">v15 Volume</th>
+                        <th style="text-align: right; padding: 5px;">Hourly Volume</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 5px;">3:30-3:45</td>
+                        <td style="text-align: right; padding: 5px;">392</td>
+                        <td style="text-align: right; padding: 5px;">...</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">3:45-4:00</td>
+                        <td style="text-align: right; padding: 5px;">419</td>
+                        <td style="text-align: right; padding: 5px;">...</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">4:00-4:15</td>
+                        <td style="text-align: right; padding: 5px;"><b>475</b></td>
+                        <td style="text-align: right; padding: 5px;">...</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">4:15-4:30</td>
+                        <td style="text-align: right; padding: 5px;"><b>475</b></td>
+                        <td style="text-align: right; padding: 5px;">1761</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">4:30-4:45</td>
+                        <td style="text-align: right; padding: 5px;">449</td>
+                        <td style="text-align: right; padding: 5px;"><b>1818</b></td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">4:45-5:00</td>
+                        <td style="text-align: right; padding: 5px;">409</td>
+                        <td style="text-align: right; padding: 5px;">1808</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">5:00-5:15</td>
+                        <td style="text-align: right; padding: 5px;">434</td>
+                        <td style="text-align: right; padding: 5px;">1767</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">5:15-5:30</td>
+                        <td style="text-align: right; padding: 5px;">468</td>
+                        <td style="text-align: right; padding: 5px;">1760</td>
+                    </tr>
+                </tbody>
+            </table>
+            <table style="width:100%; border-collapse: collapse; font-size: 0.9em;">
+                <thead>
+                    <tr style="border-bottom: 1px solid #ccc;">
+                        <th style="text-align: left; padding: 5px;">Approach</th>
+                        <th style="text-align: right; padding: 5px;">Right</th>
+                        <th style="text-align: right; padding: 5px;">Through</th>
+                        <th style="text-align: right; padding: 5px;">Left</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 5px;">North</td>
+                        <td style="text-align: right; padding: 5px;">62</td>
+                        <td style="text-align: right; padding: 5px;">0</td>
+                        <td style="text-align: right; padding: 5px;">30</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">South</td>
+                        <td style="text-align: right; padding: 5px;">41</td>
+                        <td style="text-align: right; padding: 5px;">19</td>
+                        <td style="text-align: right; padding: 5px;">36</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">East</td>
+                        <td style="text-align: right; padding: 5px;">73</td>
+                        <td style="text-align: right; padding: 5px;">827</td>
+                        <td style="text-align: right; padding: 5px;">0</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">West</td>
+                        <td style="text-align: right; padding: 5px;">0</td>
+                        <td style="text-align: right; padding: 5px;">716</td>
+                        <td style="text-align: right; padding: 5px;">28</td>
+                    </tr>
+                </tbody>
+            </table>
+            `,
             location: {
-                center: [6.15116, 46.20595],
-                zoom: 12.52,
-                pitch: 8.01,
+                center: [-113.51029, 53.54094],
+                zoom: 18.69,
+                pitch: 32,
                 bearing: 0.00
             },
             mapAnimation: 'flyTo',
-            rotateAnimation: false,
+            rotateAnimation: true,
             callback: '',
             onChapterEnter: [],
             onChapterExit: []
         },
         {
             id: 'fourth-chapter',
-            alignment: 'fully',
+            alignment: 'right',
             hidden: false,
-            title: 'Buenos Aires',
-            image: './assets/buenos-aires.jpg',
-            description: 'Buenos Aires, the capital of Argentina, is a dynamic city known for its European-inspired architecture, vibrant tango culture, and rich culinary scene. Often called the "Paris of South America," it blends historic charm with modern energy.  You can add as many chapters as you need, just copy the JSON data and make changes.',
+            title: '109 St NW Intersection',
+            image: './assets/109st.JPG',
+            description: `
+            <b>Peak Hour Factor (PHF): 0.94448</b>
+            <table style="width:100%; border-collapse: collapse; font-size: 0.9em;">
+                <thead>
+                    <tr style="border-bottom: 1px solid #ccc;">
+                        <th style="text-align: left; padding: 5px;">TIME</th>
+                        <th style="text-align: right; padding: 5px;">v15 Volume</th>
+                        <th style="text-align: right; padding: 5px;">Hourly Volume</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 5px;">3:30-3:45</td>
+                        <td style="text-align: right; padding: 5px;">696</td>
+                        <td style="text-align: right; padding: 5px;">...</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">3:45-4:00</td>
+                        <td style="text-align: right; padding: 5px;">690</td>
+                        <td style="text-align: right; padding: 5px;">...</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">4:00-4:15</td>
+                        <td style="text-align: right; padding: 5px;">704</td>
+                        <td style="text-align: right; padding: 5px;">...</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">4:15-4:30</td>
+                        <td style="text-align: right; padding: 5px;">740</td>
+                        <td style="text-align: right; padding: 5px;">2830</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">4:30-4:45</td>
+                        <td style="text-align: right; padding: 5px;"><b>788</b></td>
+                        <td style="text-align: right; padding: 5px;">2922</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">4:45-5:00</td>
+                        <td style="text-align: right; padding: 5px;">745</td>
+                        <td style="text-align: right; padding: 5px;"><b>2977</b></td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">5:00-5:15</td>
+                        <td style="text-align: right; padding: 5px;">646</td>
+                        <td style="text-align: right; padding: 5px;">2919</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">5:15-5:30</td>
+                        <td style="text-align: right; padding: 5px;">759</td>
+                        <td style="text-align: right; padding: 5px;">2938</td>
+                    </tr>
+                </tbody>
+            </table>
+            <table style="width:100%; border-collapse: collapse; font-size: 0.9em;">
+                <thead>
+                    <tr style="border-bottom: 1px solid #ccc;">
+                        <th style="text-align: left; padding: 5px;">Approach</th>
+                        <th style="text-align: right; padding: 5px;">Right</th>
+                        <th style="text-align: right; padding: 5px;">Through</th>
+                        <th style="text-align: right; padding: 5px;">Left</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 5px;">North</td>
+                        <td style="text-align: right; padding: 5px;">98</td>
+                        <td style="text-align: right; padding: 5px;">717</td>
+                        <td style="text-align: right; padding: 5px;">92</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">South</td>
+                        <td style="text-align: right; padding: 5px;">22</td>
+                        <td style="text-align: right; padding: 5px;">357</td>
+                        <td style="text-align: right; padding: 5px;">228</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">East</td>
+                        <td style="text-align: right; padding: 5px;">110</td>
+                        <td style="text-align: right; padding: 5px;">550</td>
+                        <td style="text-align: right; padding: 5px;">174</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">West</td>
+                        <td style="text-align: right; padding: 5px;">258</td>
+                        <td style="text-align: right; padding: 5px;">324</td>
+                        <td style="text-align: right; padding: 5px;">97</td>
+                    </tr>
+                </tbody>
+            </table>
+            `,
             location: {
-                center: [-58.54195, -34.71600],
-                zoom: 4,
-                pitch: 0,
-                bearing: 0
+                center: [-113.50844, 53.54095],
+                zoom: 18.34,
+                pitch: 54.42,
+                bearing: -90.77
             },
             mapAnimation: 'flyTo',
-            rotateAnimation: false,
+            rotateAnimation: true,
             callback: '',
             onChapterEnter: [],
             onChapterExit: []
