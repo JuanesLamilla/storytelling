@@ -166,18 +166,18 @@ var config = {
                     </tr>
                     <tr>
                         <td style="padding: 5px;">4:00-4:15</td>
-                        <td style="text-align: right; padding: 5px;"><b>475</b></td>
+                        <td style="text-align: right; padding: 5px;"><b>475*</b></td>
                         <td style="text-align: right; padding: 5px;">...</td>
                     </tr>
                     <tr>
                         <td style="padding: 5px;">4:15-4:30</td>
-                        <td style="text-align: right; padding: 5px;"><b>475</b></td>
+                        <td style="text-align: right; padding: 5px;"><b>475*</b></td>
                         <td style="text-align: right; padding: 5px;">1761</td>
                     </tr>
                     <tr>
                         <td style="padding: 5px;">4:30-4:45</td>
                         <td style="text-align: right; padding: 5px;">449</td>
-                        <td style="text-align: right; padding: 5px;"><b>1818</b></td>
+                        <td style="text-align: right; padding: 5px;"><b>1818*</b></td>
                     </tr>
                     <tr>
                         <td style="padding: 5px;">4:45-5:00</td>
@@ -284,13 +284,13 @@ var config = {
                     </tr>
                     <tr>
                         <td style="padding: 5px;">4:30-4:45</td>
-                        <td style="text-align: right; padding: 5px;"><b>788</b></td>
+                        <td style="text-align: right; padding: 5px;"><b>788*</b></td>
                         <td style="text-align: right; padding: 5px;">2922</td>
                     </tr>
                     <tr>
                         <td style="padding: 5px;">4:45-5:00</td>
                         <td style="text-align: right; padding: 5px;">745</td>
-                        <td style="text-align: right; padding: 5px;"><b>2977</b></td>
+                        <td style="text-align: right; padding: 5px;"><b>2977*</b></td>
                     </tr>
                     <tr>
                         <td style="padding: 5px;">5:00-5:15</td>
